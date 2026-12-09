@@ -1,0 +1,1 @@
+functions/api/football/[[path]].js
